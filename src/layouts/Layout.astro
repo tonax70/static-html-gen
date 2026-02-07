@@ -1,0 +1,96 @@
+---
+import "./index.css";
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <!-- <link rel="icon" type="image/svg+xml" href="/favicon.svg" /> -->
+    <!-- <link
+      rel="stylesheet"
+      href="https://www.vietinbank.vn/ls/font/vietinfont2.css"
+    /> -->
+    <meta name="generator" content={Astro.generator} />
+    <title>eFAST - Câu hỏi thường gặp</title>
+    <style>
+      @font-face {
+        font-family: "SVN-Gilroy";
+        font-weight: 400;
+        font-style: normal;
+        src: url("/fonts/SVN-Gilroy/SVN-Gilroy-Regular.otf") format("opentype");
+      }
+      @font-face {
+        font-family: "SVN-Gilroy";
+        font-weight: 400;
+        font-style: italic;
+        src: url("/fonts/SVN-Gilroy/SVN-Gilroy-Italic.otf") format("opentype");
+      }
+      @font-face {
+        font-family: "SVN-Gilroy";
+        font-weight: 500;
+        font-style: normal;
+        src: url("/fonts/SVN-Gilroy/SVN-Gilroy-Medium.otf") format("opentype");
+      }
+      @font-face {
+        font-family: "SVN-Gilroy";
+        font-weight: 500;
+        font-style: italic;
+        src: url("/fonts/SVN-Gilroy/SVN-Gilroy-Medium-Italic.otf")
+          format("opentype");
+      }
+      @font-face {
+        font-family: "SVN-Gilroy";
+        font-weight: 600;
+        font-style: normal;
+        src: url("/fonts/SVN-Gilroy/SVN-Gilroy-SemiBold.otf") format("opentype");
+      }
+      @font-face {
+        font-family: "SVN-Gilroy";
+        font-weight: 600;
+        font-style: italic;
+        src: url("/fonts/SVN-Gilroy/SVN-Gilroy-SemiBold-Italic.otf")
+          format("opentype");
+      }
+      @font-face {
+        font-family: "SVN-Gilroy";
+        font-weight: 700;
+        font-style: normal;
+        src: url("/fonts/SVN-Gilroy/SVN-Gilroy-Bold.otf") format("opentype");
+      }
+      @font-face {
+        font-family: "SVN-Gilroy";
+        font-weight: 700;
+        font-style: italic;
+        src: url("/fonts/SVN-Gilroy/SVN-Gilroy-Bold-Italic.otf")
+          format("opentype");
+      }
+      @font-face {
+        font-family: "SVN-Gilroy";
+        font-weight: 800;
+        font-style: normal;
+        src: url("/fonts/SVN-Gilroy/SVN-Gilroy-XBold.otf") format("opentype");
+      }
+      @font-face {
+        font-family: "SVN-Gilroy";
+        font-weight: 800;
+        font-style: italic;
+        src: url("/fonts/SVN-Gilroy/SVN-Gilroy-XBold-Italic.otf")
+          format("opentype");
+      }
+    </style>
+  </head>
+  <body>
+    <div id="body-container">
+      <slot />
+    </div>
+  </body>
+</html>
+
+<style>
+  html,
+  body {
+    font-family: SVN-Gilroy;
+  }
+</style>
